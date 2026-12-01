@@ -16692,8 +16692,6 @@ body:has(#content.source-book-page)
       padding-top: 13.35cqw;
     }
 
-    #content.source-book-page > .pg8-page::before { content: none; }
-
     #content.source-book-page .pg8-content,
     #content.source-book-page .pg8-section {
       box-sizing: border-box;
@@ -16719,17 +16717,6 @@ body:has(#content.source-book-page)
     #content.source-book-page .pg8-swatch { width: 3.85cqw; height: 3.1cqw; }
     #content.source-book-page .pg8-caption { margin-top: .65cqw; }
     #content.source-book-page .pg8-section { margin-top: 1.8cqw; }
-
-    .pg8-page::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 3rem;
-      height: 15rem;
-      border-radius: 0 0 1.3rem 0;
-      background: #3195a2;
-    }
 
     .pg8-content,
     .pg8-section {
@@ -16823,11 +16810,6 @@ body:has(#content.source-book-page)
     @media (max-width:42rem) {
       #content {
         padding: 2rem 1rem 2.5rem;
-      }
-
-      .pg8-page::before {
-        width: 1.2rem;
-        height: 7rem;
       }
 
       .pg8-content,
